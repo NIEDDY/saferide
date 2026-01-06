@@ -1,0 +1,10 @@
+project_id = "lmrqsgcgvnwfchvduayc"
+
+[functions.send-otp]
+verify_jwt = false
+
+[functions.reset-password]
+verify_jwt = false
+
+[functions.get-maps-key]
+verify_jwt = false
